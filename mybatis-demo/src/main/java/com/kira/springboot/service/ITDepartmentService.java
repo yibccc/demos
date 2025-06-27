@@ -13,4 +13,11 @@ import com.baomidou.mybatisplus.extension.service.IService;
  */
 public interface ITDepartmentService extends IService<TDepartment> {
 
+    TDepartment getByTId(Long id);
+
+    Long insert(TDepartment tDepartment);
+
+    Long updateId(TDepartment tDepartment);
+
+    Long delete(Long id);
 }

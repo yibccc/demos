@@ -1,5 +1,5 @@
 server:
-  port: 18080
+  port: 18083
 
 spring:
   datasource:
@@ -20,3 +20,7 @@ mybatis-plus:
       # 数据库配置
       id-type: auto
   mapper-locations: classpath:/mapper/**.xml
+
+#logging:
+#  level:
+#    sql: debug

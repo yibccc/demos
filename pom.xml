@@ -17,6 +17,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>mybatis-demo</module>
+        <module>mybatis-tab</module>
     </modules>
 
     <properties>
@@ -47,6 +48,11 @@
             <groupId>com.alibaba</groupId>
             <artifactId>druid-spring-boot-starter</artifactId>
             <version>1.2.1</version>
+        </dependency>
+
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
         </dependency>
 
     </dependencies>
