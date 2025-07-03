@@ -4,7 +4,10 @@ import com.kira.tab.entity.TEmployee;
 import com.kira.tab.mapper.TEmployeeMapper;
 import com.kira.tab.service.ITEmployeeService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.kira.tab.vo.EmployeeVO;
 import org.springframework.stereotype.Service;
+
+import javax.annotation.Resource;
 
 /**
  * <p>
@@ -17,4 +20,11 @@ import org.springframework.stereotype.Service;
 @Service
 public class TEmployeeServiceImpl extends ServiceImpl<TEmployeeMapper, TEmployee> implements ITEmployeeService {
 
+    @Resource
+    private TEmployeeMapper mapper;
+
+    @Override
+    public EmployeeVO queryAllInfo(Long id) {
+        return mapper.queryAllInfo(id);
+    }
 }

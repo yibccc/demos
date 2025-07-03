@@ -2,6 +2,9 @@ package com.kira.tab.mapper;
 
 import com.kira.tab.entity.TDepartment;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import org.apache.ibatis.annotations.Param;
+
+import java.util.List;
 
 /**
  * <p>
@@ -13,4 +16,11 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  */
 public interface TDepartmentMapper extends BaseMapper<TDepartment> {
 
+    Long insertOne(TDepartment tDepartment);
+
+    List<TDepartment> queryOne(Long id);
+
+    List<TDepartment> queryOnes(@Param("ids") List<Long> ids);
+
+    void updateOne(TDepartment tDepartment);
 }

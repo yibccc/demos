@@ -2,4 +2,20 @@
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="com.kira.tab.mapper.TEmployeeMapper">
 
+
+    <resultMap id="EmployeeVOMap" type="com.kira.tab.vo.EmployeeVO">
+        <id property="id" column="id"/>
+        <result property="empName" column="emp_name"/>
+        <result property="gender" column="gender"/>
+        <result property="email" column="email"/>
+        <result property="hireDate" column="hire_date"/>
+        <result property="salary" column="salary"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+        <association property="tDepartment" column="dept_id" select="com.kira.tab.mapper.TDepartmentMapper.queryOne"/>
+    </resultMap>
+
+    <select id="queryAllInfo" parameterType="long" resultMap="EmployeeVOMap">
+        SELECT * From t_employee where id = #{id};
+    </select>
 </mapper>

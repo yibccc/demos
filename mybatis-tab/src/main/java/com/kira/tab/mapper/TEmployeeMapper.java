@@ -2,6 +2,7 @@ package com.kira.tab.mapper;
 
 import com.kira.tab.entity.TEmployee;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.kira.tab.vo.EmployeeVO;
 
 /**
  * <p>
@@ -13,4 +14,10 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  */
 public interface TEmployeeMapper extends BaseMapper<TEmployee> {
 
+    /**
+     * 查询员工所有信息
+     * @param id
+     * @return
+     */
+    EmployeeVO queryAllInfo(Long id);
 }
