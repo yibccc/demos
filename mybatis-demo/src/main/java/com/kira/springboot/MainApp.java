@@ -16,6 +16,6 @@ import javax.swing.*;
 public class MainApp {
     public static void main(String[] args) {
         // 启动！
-        SpringApplication.run(MainApp.class,args);
+        SpringApplication.run(MainApp.class);
     }
 }
