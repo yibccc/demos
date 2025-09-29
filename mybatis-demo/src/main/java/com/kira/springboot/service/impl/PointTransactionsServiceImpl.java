@@ -1,6 +1,6 @@
 package com.kira.springboot.service.impl;
 
-import com.kira.springboot.entity.PointTransactions;
+import com.kira.springboot.domain.entity.PointTransactions;
 import com.kira.springboot.mapper.PointTransactionsMapper;
 import com.kira.springboot.service.IPointTransactionsService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;

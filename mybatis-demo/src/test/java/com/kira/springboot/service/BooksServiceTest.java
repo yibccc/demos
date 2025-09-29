@@ -2,8 +2,8 @@ package com.kira.springboot.service;
 
 import com.kira.springboot.domain.Result;
 import com.kira.springboot.domain.dto.TradeDTO;
-import com.kira.springboot.entity.Books;
-import com.kira.springboot.entity.Users;
+import com.kira.springboot.domain.entity.Books;
+import com.kira.springboot.domain.entity.Users;
 import com.kira.springboot.mapper.BooksMapper;
 import com.kira.springboot.mapper.UsersMapper;
 import com.kira.springboot.service.impl.BooksServiceImpl;

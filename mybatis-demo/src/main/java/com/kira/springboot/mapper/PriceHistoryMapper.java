@@ -1,6 +1,6 @@
 package com.kira.springboot.mapper;
 
-import com.kira.springboot.entity.PriceHistory;
+import com.kira.springboot.domain.entity.PriceHistory;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
 /**

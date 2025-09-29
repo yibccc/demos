@@ -1,6 +1,6 @@
 package com.kira.springboot.mapper;
 
-import com.kira.springboot.entity.OrderItems;
+import com.kira.springboot.domain.entity.OrderItems;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
 /**

@@ -39,7 +39,7 @@
     <select id="selectStockById" resultType="com.kira.springboot.domain.dto.StockDto" parameterType="java.lang.Long">
         select stockDto,version from books where id = #{bookId}
     </select>
-    <select id="selectBook" resultType="com.kira.springboot.entity.Books">
+    <select id="selectBook" resultType="com.kira.springboot.domain.entity.Books">
             select * from books where id = #{bookId}
     </select>
 

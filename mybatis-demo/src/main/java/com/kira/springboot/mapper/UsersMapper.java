@@ -1,6 +1,6 @@
 package com.kira.springboot.mapper;
 
-import com.kira.springboot.entity.Users;
+import com.kira.springboot.domain.entity.Users;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Param;
 

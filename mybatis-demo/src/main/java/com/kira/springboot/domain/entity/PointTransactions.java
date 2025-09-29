@@ -1,10 +1,8 @@
-package com.kira.springboot.entity;
+package com.kira.springboot.domain.entity;
 
 import com.baomidou.mybatisplus.annotation.TableName;
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;
-
-import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.io.Serializable;
 import lombok.Data;
@@ -13,7 +11,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 用户信息表
+ * 积分变动记录表
  * </p>
  *
  * @author kira
@@ -22,35 +20,48 @@ import lombok.experimental.Accessors;
 @Data
 @EqualsAndHashCode(callSuper = false)
 @Accessors(chain = true)
-@TableName("users")
-public class Users implements Serializable {
+@TableName("point_transactions")
+public class PointTransactions implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
     /**
-     * 用户ID
+     * 积分交易ID
      */
     @TableId(value = "id", type = IdType.AUTO)
     private Long id;
 
     /**
-     * 用户名
+     * 用户ID
      */
-    private String username;
+    private Long userId;
 
     /**
-     * 邮箱
+     * 关联订单ID
      */
-    private String email;
+    private Long orderId;
 
     /**
-     * 积分余额
+     * 积分变动数量(正数为增加，负数为扣减)
      */
-    private BigDecimal points;
+    private Integer pointsChange;
+
+    /**
+     * 变动后的积分余额
+     */
+    private Integer balanceAfter;
+
+    /**
+     * 交易类型
+     */
+    private String transactionType;
+
+    /**
+     * 描述
+     */
+    private String description;
 
     private LocalDateTime createdAt;
-
-    private LocalDateTime updatedAt;
 
 
 }

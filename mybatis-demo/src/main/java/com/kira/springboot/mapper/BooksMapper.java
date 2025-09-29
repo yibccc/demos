@@ -1,7 +1,7 @@
 package com.kira.springboot.mapper;
 
 import com.kira.springboot.domain.dto.StockDto;
-import com.kira.springboot.entity.Books;
+import com.kira.springboot.domain.entity.Books;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Param;
 

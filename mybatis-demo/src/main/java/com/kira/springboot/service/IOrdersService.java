@@ -1,6 +1,6 @@
 package com.kira.springboot.service;
 
-import com.kira.springboot.entity.Orders;
+import com.kira.springboot.domain.entity.Orders;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**

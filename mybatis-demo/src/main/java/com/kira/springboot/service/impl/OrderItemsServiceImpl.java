@@ -1,6 +1,6 @@
 package com.kira.springboot.service.impl;
 
-import com.kira.springboot.entity.OrderItems;
+import com.kira.springboot.domain.entity.OrderItems;
 import com.kira.springboot.mapper.OrderItemsMapper;
 import com.kira.springboot.service.IOrderItemsService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;

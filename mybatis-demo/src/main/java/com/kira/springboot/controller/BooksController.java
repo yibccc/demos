@@ -3,13 +3,10 @@ package com.kira.springboot.controller;
 
 import com.kira.springboot.domain.Result;
 import com.kira.springboot.domain.dto.TradeDTO;
-import com.kira.springboot.entity.Books;
+import com.kira.springboot.domain.entity.Books;
 import com.kira.springboot.service.IBooksService;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
-import io.swagger.v3.oas.annotations.Parameter;
-import org.apache.catalina.LifecycleState;
-import org.apache.ibatis.annotations.Param;
 import org.springframework.web.bind.annotation.*;
 
 import javax.servlet.http.HttpServletResponse;

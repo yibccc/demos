@@ -1,4 +1,4 @@
-package com.kira.springboot.entity;
+package com.kira.springboot.domain.entity;
 
 import java.math.BigDecimal;
 import com.baomidou.mybatisplus.annotation.TableName;
@@ -12,7 +12,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 订单表
+ * 价格调整历史表
  * </p>
  *
  * @author kira
@@ -21,40 +21,43 @@ import lombok.experimental.Accessors;
 @Data
 @EqualsAndHashCode(callSuper = false)
 @Accessors(chain = true)
-@TableName("orders")
-public class Orders implements Serializable {
+@TableName("price_history")
+public class PriceHistory implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
     /**
-     * 订单ID
+     * 价格历史ID
      */
     @TableId(value = "id", type = IdType.AUTO)
     private Long id;
 
     /**
-     * 用户ID
+     * 图书ID
      */
-    private Long userId;
+    private Long bookId;
 
     /**
-     * 订单总金额
+     * 调整前价格
      */
-    private BigDecimal totalAmount;
+    private BigDecimal oldPrice;
 
     /**
-     * 使用的积分
+     * 调整后价格
      */
-    private Integer pointsUsed;
+    private BigDecimal newPrice;
 
     /**
-     * 订单状态
+     * 调整时的库存
      */
-    private String status;
+    private Integer stockAtChange;
+
+    /**
+     * 价格调整原因
+     */
+    private String changeReason;
 
     private LocalDateTime createdAt;
-
-    private LocalDateTime updatedAt;
 
 
 }

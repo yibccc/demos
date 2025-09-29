@@ -62,7 +62,7 @@
     <inspection_tool class="AlibabaUseQuietReferenceNotation" enabled="false" level="WARNING" enabled_by_default="false" />
     <inspection_tool class="AlibabaUseRightCaseForDateFormat" enabled="false" level="WARNING" enabled_by_default="false" />
     <inspection_tool class="JavadocDeclaration" enabled="true" level="WARNING" enabled_by_default="true">
-      <option name="ADDITIONAL_TAGS" value="create" />
+      <option name="ADDITIONAL_TAGS" value="create,description:" />
     </inspection_tool>
     <inspection_tool class="MapOrSetKeyShouldOverrideHashCodeEquals" enabled="false" level="WARNING" enabled_by_default="false" />
   </profile>

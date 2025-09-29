@@ -13,9 +13,9 @@ import javax.swing.*;
  */
 @SpringBootApplication
 @MapperScan("com.kira.springboot.mapper")
-public class MainApp {
+public class MybatisApp {
     public static void main(String[] args) {
         // 启动！
-        SpringApplication.run(MainApp.class);
+        SpringApplication.run(MybatisApp.class,args);
     }
 }

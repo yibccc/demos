@@ -1,6 +1,6 @@
 package com.kira.springboot.service.impl;
 
-import com.kira.springboot.entity.Users;
+import com.kira.springboot.domain.entity.Users;
 import com.kira.springboot.mapper.UsersMapper;
 import com.kira.springboot.service.IUsersService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;

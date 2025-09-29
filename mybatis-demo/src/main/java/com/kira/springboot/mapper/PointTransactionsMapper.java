@@ -1,6 +1,6 @@
 package com.kira.springboot.mapper;
 
-import com.kira.springboot.entity.PointTransactions;
+import com.kira.springboot.domain.entity.PointTransactions;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
 /**

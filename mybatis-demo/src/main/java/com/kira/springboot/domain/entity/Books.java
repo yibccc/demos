@@ -1,4 +1,4 @@
-package com.kira.springboot.entity;
+package com.kira.springboot.domain.entity;
 
 import java.math.BigDecimal;
 import com.alibaba.excel.annotation.ExcelProperty;

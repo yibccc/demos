@@ -10,10 +10,10 @@
         update users set points = points -  #{multiply} where id = #{userId}
     </update>
 
-    <select id="select" resultType="com.kira.springboot.entity.Users" parameterType="java.lang.Long">
+    <select id="select" resultType="com.kira.springboot.domain.entity.Users" parameterType="java.lang.Long">
         select * from users where id = #{userId} for update
     </select>
-    <select id="selectUsers" resultType="com.kira.springboot.entity.Users">
+    <select id="selectUsers" resultType="com.kira.springboot.domain.entity.Users">
         select * from users where id = #{userId} for update skip locked
     </select>
 </mapper>

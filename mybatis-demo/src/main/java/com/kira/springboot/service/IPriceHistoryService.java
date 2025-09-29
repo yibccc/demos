@@ -1,6 +1,6 @@
 package com.kira.springboot.service;
 
-import com.kira.springboot.entity.PriceHistory;
+import com.kira.springboot.domain.entity.PriceHistory;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**

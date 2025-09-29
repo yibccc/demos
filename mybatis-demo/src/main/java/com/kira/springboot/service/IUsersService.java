@@ -1,6 +1,6 @@
 package com.kira.springboot.service;
 
-import com.kira.springboot.entity.Users;
+import com.kira.springboot.domain.entity.Users;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 import java.math.BigDecimal;
