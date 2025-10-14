@@ -17,7 +17,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>mybatis-demo</module>
-        <module>hsp-java</module>
+        <module>java-exercise</module>
         <module>yibccc-exercise</module>
     </modules>
 
